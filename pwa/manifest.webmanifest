@@ -1,0 +1,36 @@
+{
+  "name": "Spikebeat · Vóley al ritmo",
+  "short_name": "Spikebeat",
+  "description": "Recibe, coloca y remata al ritmo de tu música. Juega también sin conexión.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "es",
+  "background_color": "#090a18",
+  "theme_color": "#090a18",
+  "categories": [
+    "games",
+    "music",
+    "sports"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
